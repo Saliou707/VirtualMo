@@ -116,8 +116,8 @@ export function RegisterPage() {
         {/* Logo */}
         <div className="text-center mb-8">
           <Link to="/" className="inline-flex items-center gap-2">
-            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-emerald-500 to-emerald-600 flex items-center justify-center">
-              <CreditCard className="w-6 h-6 text-white" />
+            <div className="w-12 h-12 rounded-xl overflow-hidden flex items-center justify-center bg-white shadow-md ring-1 ring-slate-800">
+              <img src="/logo.png" alt="VirtualMo Logo" className="w-full h-full object-contain" />
             </div>
             <span className="text-2xl font-bold text-white">
               Virtual<span className="text-emerald-400">Mo</span>

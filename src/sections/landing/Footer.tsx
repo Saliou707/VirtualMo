@@ -42,8 +42,8 @@ export function Footer() {
           {/* Brand */}
           <div className="col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-500 to-emerald-600 flex items-center justify-center">
-                <CreditCard className="w-5 h-5 text-white" />
+              <div className="w-10 h-10 rounded-lg overflow-hidden flex items-center justify-center bg-white shadow-sm ring-1 ring-slate-800">
+                <img src="/logo.png" alt="VirtualMo Logo" className="w-full h-full object-contain" />
               </div>
               <span className="text-xl font-bold text-white">
                 Virtual<span className="text-emerald-400">Mo</span>
