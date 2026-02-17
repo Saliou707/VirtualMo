@@ -13,7 +13,7 @@ export function DashboardHome() {
   const [isGenerateModalOpen, setIsGenerateModalOpen] = useState(false);
   const [isRechargeModalOpen, setIsRechargeModalOpen] = useState(false);
   const [selectedCardId, setSelectedCardId] = useState('');
-  
+
   const { cards } = useCardsStore();
   const { transactions } = useTransactionsStore();
 
@@ -28,7 +28,7 @@ export function DashboardHome() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold text-white">Tableau de bord</h1>
-          <p className="text-slate-400">Bienvenue sur votre espace VirtualCard Africa</p>
+          <p className="text-slate-400">Bienvenue sur votre espace VirtualMo Africa</p>
         </div>
         <Button
           onClick={() => setIsGenerateModalOpen(true)}
@@ -89,11 +89,10 @@ export function DashboardHome() {
                       </div>
                       <div className="flex justify-between items-center">
                         <span className="text-slate-400 text-sm">Statut</span>
-                        <span className={`px-2 py-1 rounded-full text-xs ${
-                          card.status === 'active' 
-                            ? 'bg-emerald-500/20 text-emerald-400' 
+                        <span className={`px-2 py-1 rounded-full text-xs ${card.status === 'active'
+                            ? 'bg-emerald-500/20 text-emerald-400'
                             : 'bg-rose-500/20 text-rose-400'
-                        }`}>
+                          }`}>
                           {card.status === 'active' ? 'Active' : 'Gelée'}
                         </span>
                       </div>
@@ -132,7 +131,7 @@ export function DashboardHome() {
               Voir tout →
             </a>
           </div>
-          
+
           <div className="p-4 rounded-2xl bg-slate-800/50 border border-slate-700/50">
             <TransactionList transactions={transactions} />
           </div>
@@ -140,11 +139,11 @@ export function DashboardHome() {
       </div>
 
       {/* Modals */}
-      <GenerateCardModal 
-        isOpen={isGenerateModalOpen} 
-        onClose={() => setIsGenerateModalOpen(false)} 
+      <GenerateCardModal
+        isOpen={isGenerateModalOpen}
+        onClose={() => setIsGenerateModalOpen(false)}
       />
-      
+
       <MobileMoneyRecharge
         isOpen={isRechargeModalOpen}
         onClose={() => setIsRechargeModalOpen(false)}

@@ -52,22 +52,22 @@ export function VirtualCardComponent({ card, showDetails = false, isMini = false
 
   return (
     <div className="flip-card w-full max-w-md mx-auto" style={{ perspective: '1000px' }}>
-      <div 
+      <div
         className={`flip-card-inner relative w-full aspect-[1.586] transition-transform duration-600 ${showCardDetails ? '' : ''}`}
-        style={{ 
+        style={{
           transformStyle: 'preserve-3d',
           transform: showCardDetails ? 'rotateY(180deg)' : 'rotateY(0deg)'
         }}
       >
         {/* Front of card */}
-        <div 
+        <div
           className={`absolute inset-0 w-full h-full rounded-2xl bg-gradient-to-br ${gradientClass} p-6 overflow-hidden shadow-2xl`}
           style={{ backfaceVisibility: 'hidden' }}
         >
           {/* Background decorations */}
           <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/3" />
           <div className="absolute bottom-0 left-0 w-48 h-48 bg-black/10 rounded-full translate-y-1/3 -translate-x-1/4" />
-          
+
           {/* Card content */}
           <div className="relative z-10 flex flex-col justify-between h-full">
             {/* Header */}
@@ -115,9 +115,9 @@ export function VirtualCardComponent({ card, showDetails = false, isMini = false
         </div>
 
         {/* Back of card */}
-        <div 
+        <div
           className={`absolute inset-0 w-full h-full rounded-2xl bg-gradient-to-br ${gradientClass} overflow-hidden shadow-2xl`}
-          style={{ 
+          style={{
             backfaceVisibility: 'hidden',
             transform: 'rotateY(180deg)'
           }}
@@ -144,7 +144,7 @@ export function VirtualCardComponent({ card, showDetails = false, isMini = false
           {/* Instructions */}
           <div className="px-6 mt-4">
             <p className="text-white/70 text-xs text-center">
-              This card is property of VirtualCard Africa. If found, please return to nearest branch.
+              This card is property of VirtualMo Africa. If found, please return to nearest branch.
             </p>
           </div>
 

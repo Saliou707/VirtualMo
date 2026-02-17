@@ -50,7 +50,7 @@ export function FAQ() {
             Questions <span className="text-gradient">fréquentes</span>
           </h2>
           <p className="text-lg text-slate-400">
-            Tout ce que vous devez savoir sur VirtualCard Africa
+            Tout ce que vous devez savoir sur VirtualMo Africa
           </p>
         </div>
 

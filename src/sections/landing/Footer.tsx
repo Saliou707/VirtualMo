@@ -46,17 +46,17 @@ export function Footer() {
                 <CreditCard className="w-5 h-5 text-white" />
               </div>
               <span className="text-xl font-bold text-white">
-                Virtual<span className="text-emerald-400">Card</span>
+                Virtual<span className="text-emerald-400">Mo</span>
               </span>
             </div>
             <p className="text-slate-400 text-sm mb-6 max-w-xs">
-              La solution simple et sécurisée pour créer des cartes bancaires virtuelles 
+              La solution simple et sécurisée pour créer des cartes bancaires virtuelles
               et payer en ligne depuis l'Afrique.
             </p>
             <div className="space-y-2">
-              <a href="mailto:hello@virtualcard.africa" className="flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors">
+              <a href="mailto:hello@virtualmo.africa" className="flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors">
                 <Mail className="w-4 h-4" />
-                hello@virtualcard.africa
+                hello@virtualmo.africa
               </a>
               <a href="tel:+2252720304050" className="flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors">
                 <Phone className="w-4 h-4" />
@@ -126,7 +126,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-slate-500">
-            © 2024 VirtualCard Africa. Tous droits réservés.
+            © 2024 VirtualMo Africa. Tous droits réservés.
           </p>
           <div className="flex items-center gap-4">
             {socialLinks.map((social) => (

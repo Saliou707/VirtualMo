@@ -33,9 +33,8 @@ export function Navbar() {
   ] : [];
 
   return (
-    <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-      isLanding ? 'bg-transparent' : 'bg-slate-900/80 backdrop-blur-xl border-b border-slate-800'
-    }`}>
+    <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isLanding ? 'bg-transparent' : 'bg-slate-900/80 backdrop-blur-xl border-b border-slate-800'
+      }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -44,7 +43,7 @@ export function Navbar() {
               <CreditCard className="w-5 h-5 text-white" />
             </div>
             <span className="text-xl font-bold text-white">
-              Virtual<span className="text-emerald-400">Card</span>
+              Virtual<span className="text-emerald-400">Mo</span>
             </span>
           </Link>
 
@@ -71,7 +70,7 @@ export function Navbar() {
                   <Bell className="w-5 h-5" />
                   <span className="absolute top-1 right-1 w-2 h-2 bg-emerald-500 rounded-full" />
                 </button>
-                
+
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
                     <button className="flex items-center gap-3 p-2 rounded-lg hover:bg-slate-800 transition-colors">
@@ -88,14 +87,14 @@ export function Navbar() {
                     </button>
                   </DropdownMenuTrigger>
                   <DropdownMenuContent align="end" className="w-56 bg-slate-800 border-slate-700">
-                    <DropdownMenuItem 
+                    <DropdownMenuItem
                       onClick={() => navigate('/dashboard')}
                       className="text-slate-300 hover:text-white hover:bg-slate-700 cursor-pointer"
                     >
                       <User className="w-4 h-4 mr-2" />
                       Mon compte
                     </DropdownMenuItem>
-                    <DropdownMenuItem 
+                    <DropdownMenuItem
                       onClick={() => navigate('/dashboard/cards')}
                       className="text-slate-300 hover:text-white hover:bg-slate-700 cursor-pointer"
                     >
@@ -103,7 +102,7 @@ export function Navbar() {
                       Mes cartes
                     </DropdownMenuItem>
                     <DropdownMenuSeparator className="bg-slate-700" />
-                    <DropdownMenuItem 
+                    <DropdownMenuItem
                       onClick={handleLogout}
                       className="text-rose-400 hover:text-rose-300 hover:bg-slate-700 cursor-pointer"
                     >
@@ -156,7 +155,7 @@ export function Navbar() {
                 {link.label}
               </a>
             ))}
-            
+
             {isAuthenticated ? (
               <>
                 <button
